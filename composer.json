@@ -1,0 +1,44 @@
+{
+    "name": "tsaotai/tsaotai-orm",
+    "description": "TsaoTai ORM CRUD Extension for ThinkPHP 8",
+    "type": "library",
+    "license": "Apache-2.0",
+    "keywords": ["thinkphp", "orm", "crud", "tsaotai"],
+    "homepage": "https://github.com/tsaotai/tsaotai-orm",
+    "authors": [
+        {
+            "name": "TsaoTai",
+            "email": "n@jimao.xin",
+            "homepage": "https://github.com/tsaotai"
+        }
+    ],
+    "require": {
+        "php": ">=8.0.0",
+        "topthink/framework": "^8.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "tsaotai\\orm\\": "src/"
+        },
+        "files": [
+            "src/helper.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "tsaotai\\orm\\tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "think": {
+            "services": [
+                "tsaotai\\orm\\Service"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
